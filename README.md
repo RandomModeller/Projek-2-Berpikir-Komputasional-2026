@@ -12,3 +12,9 @@ Kelompok kami beranggotakan:
 Gerak bulan telah dimodelkan manusia sejak dahulu kala. Posisi bulan penting untuk navigasi, penanggalan, atau untuk menghitung fenomena lainnya (seperti pasang).
 
 Fitur:
+
+Beberapa referensi yang kami gunakan:
+http://www.jgiesen.de/elevazmoon/basics/meeus.htm#convert
+https://futureboy.us/fsp/moon.fsp
+https://ssd.jpl.nasa.gov/doc/lunar_cmd_2005_jpl_d32296.pdf
+https://ytliu0.github.io/ElpMpp02/
