@@ -18,6 +18,9 @@ http://www.jgiesen.de/elevazmoon/basics/meeus.htm#convert
 https://futureboy.us/fsp/moon.fsp
 https://ssd.jpl.nasa.gov/doc/lunar_cmd_2005_jpl_d32296.pdf
 https://ytliu0.github.io/ElpMpp02/
+https://aa.usno.navy.mil/data/MoonPhases
+https://aa.usno.navy.mil/faq/moon_phases
+https://astrologjia.com/moon-phases.html
 
 Abdillah, Y. F., & Dzulikrom, M. M. (2024). Lunar Position Calculation Algorithm With Truncated ELP/MPP02 Series. Al-Marshad: Jurnal Astronomi Islam dan Ilmu-Ilmu Berkaitan, 10(1), 1-14.
 Rahmadani, D. (2025). The Math of Moon Phases: A Calendar in the Sky. Al-Hisab: Journal of Islamic Astronomy, 2(2), 117-124.
