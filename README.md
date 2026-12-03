@@ -15,6 +15,7 @@ Fitur:
 
 Beberapa referensi yang kami gunakan:
 http://www.jgiesen.de/elevazmoon/basics/meeus.htm#convert
+http://www.geoastro.de/moonmotion/index.html
 https://futureboy.us/fsp/moon.fsp
 https://ssd.jpl.nasa.gov/doc/lunar_cmd_2005_jpl_d32296.pdf
 https://ytliu0.github.io/ElpMpp02/
