@@ -12,6 +12,10 @@ Kelompok kami beranggotakan:
 Gerak bulan telah dimodelkan manusia sejak dahulu kala. Posisi bulan penting untuk navigasi, penanggalan, atau untuk menghitung fenomena lainnya (seperti pasang).
 
 Fitur:
+1. Memberikan posisi (azimut dan elevasi) Bulan pada suatu waktu di suatu tempat.
+2. Kemampuan memilih kampus ITB sebagai posisi pengamat atau koordinat yang lain.
+3. Memberikan rincian perhitungan yang digunakan.
+4. Memberikan fase bulan beserta gambar ASCII sederhana.
 
 Beberapa referensi yang kami gunakan:
 http://www.jgiesen.de/elevazmoon/basics/meeus.htm#convert
