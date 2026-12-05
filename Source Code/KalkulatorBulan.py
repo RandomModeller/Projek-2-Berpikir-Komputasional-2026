@@ -448,7 +448,7 @@ elif fase >= 29.53058770576:
     indeks_fase = 0
 
 # Output hasil
-print(f"Menghitung posisi bulan untuk tanggal {tanggal:2d}-{bulan:2d}-{tahun:2d} pukul {jam:2d}:{menit:2d}:{detik:2d} GMT{"+" if zona_waktu >= 0 else "-"}{zona_waktu:2d}")
+print(f"Menghitung posisi bulan untuk tanggal {tanggal:02d}-{bulan:02d}-{tahun:02d} pukul {jam:02d}:{menit:02d}:{detik:02d} GMT{"+" if zona_waktu >= 0 else "-"}{zona_waktu:02d}")
 print(f"Untuk posisi lintang {latitude}° dan bujur {longitude}°" + f" ({NAMA_KAMPUS[opsi_kampus]})" if valid else "")
 pisah("Hitung waktu Julian")
 print(f"JD: {JD} hari")
