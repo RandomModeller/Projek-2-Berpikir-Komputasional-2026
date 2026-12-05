@@ -364,7 +364,7 @@ if opsi_kampus in ("1", "2", "3", "4"): # Pengguna memilih kampus
     valid = True
 else: # Pengguna memilih input koordinat manual
     latitude = float(input("Masukkan derajat lintang (utara positif, selatan negatif): "))
-    longitude = float(input("Masukkan derajat bujur (timur positif, barat negatif   ): "))
+    longitude = float(input("Masukkan derajat bujur (timur positif, barat negatif): "))
 
 # Memasukkan data waktu dan tanggal
 detik = int(input("Masukkan detik: "))
