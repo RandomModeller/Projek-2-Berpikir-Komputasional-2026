@@ -3,45 +3,45 @@ import math
 
 
 # KAMUS
-# FASE_BULAN: nama-nama fase Bulan, tuple(string)
+# FASE_BULAN:         nama-nama fase Bulan, tuple(string)
 # PERIODE_FASE_BULAN: periode 1 fase bulan (hari), float
-# KOORDINAT_ITB: koordinat kampus Ganesha, Jatinangor, Cirebon, dan Jakarta (derajat), tuple(tuple(float, float))
-# NAMA_KAMPUS: nama-nama kampus ITB, tuple(string)
-# C_JK: koefisien integer polinomial abad Julian (D, F, l, l', Me, Ve, Ea, Ma, Ju, Sa), tuple(tuple(float, float, float, float, float))
-# FAKTOR_CL: faktor koreksi periode utama osilasi periodik bujur Bulan karena gangguan Matahari dan planet. Koefisien integer, amplitudo, dan offset (phi), tuple(tuple(tuple(float), float, float))
-# FAKTOR_CL_AKSEN: faktor koreksi periodik Poisson osilasi periodik bujur Bulan karena gangguan Matahari dan planet. Koefisien integer, amplitudo, dan offset (phi), tuple(tuple(tuple(float), float, float))
-# FAKTOR_CB: faktor koreksi periode utama osilasi periodik lintang Bulan karena gangguan Matahari dan planet. Koefisien integer, amplitudo, dan offset (phi), tuple(tuple(tuple(float), float, float))
-# FAKTOR_CB_AKSEN: faktor koreksi periode Poisson osilasi periodik lintang Bulan karena gangguan Matahari dan planet. Koefisien integer, amplitudo, dan offset (phi), tuple(tuple(tuple(float), float, float))
-# detik: detik kalkulasi (detik), int
-# menit: menit kalkulasi (menit), int
-# jam: jam kalkulasi (jam), int
-# zona_waktu: zona waktu lokal (jam), int
-# hari: hari kalkulasi (hari), int
-# bulan: bulan kalkulasi (bulan), int
-# tahun: tahun kalkulasi (tahun), int
-# JD: tanggal Julian (hari), float
-# J2000: tanggal Julian ketika 11:58:55.816 GMT+0 1 Januari 2000 (hari), float
-# JD_bulan_purnama: tangga Julian Bulan purnama (hari), float
-# T: abad Julian (cy), float
-# CL: koreksi periode utama osilasi periodik bujur Bulan karena gangguan Matahari dan planet. (derajat), float
-# C_aksen_L: koreksi Poisson periodik karena ketidakteraturan lintasan orbital Bumi dan pergeseran posisi planet. (derajat cy^-1), float
-# CB: koreksi periode utama osilasi periodik bujur Bulan karena gangguan Matahari dan planet. (derajat), float
-# C_aksen_B: koreksi Poisson periodik karena ketidakteraturan lintasan orbital Bumi dan pergeseran posisi planet. (derajat cy^-1), float
-# L: librasi bujur (radian), float
-# B: librasi lintang (radian), float
-# eps: inklinasi khatulistiwa (radian), float
-# X: komponen x dari vektor posisi normal Bulan, float
-# Y: komponen y dari vektor posisi normal Bulan, float
-# Z: komponen z dari vektor posisi normal Bulan, float
-# delta: deklinasi (radian), float
-# RA: asensio rekta (radian), float
-# theta0: waktu Sideres di Greenwich (derajat), float
-# theta: waktu Sideres lokal di bujur tertentu (derajat), float
-# tau: sudut jam lokal (radian), float
-# elevation: elevasi Bulan dari pengamat (derajat), float
-# azimuth: azimut Bulan dari pengamat (derajat), float
-# fase: fase bulan (hari), float
-# indeks_fase: nomor fase bulan, float
+# KOORDINAT_ITB:      koordinat kampus Ganesha, Jatinangor, Cirebon, dan Jakarta (derajat), tuple(tuple(float, float))
+# NAMA_KAMPUS:        nama-nama kampus ITB, tuple(string)
+# C_JK:               koefisien integer polinomial abad Julian (D, F, l, l', Me, Ve, Ea, Ma, Ju, Sa), tuple(tuple(float, float, float, float, float))
+# FAKTOR_CL:          faktor koreksi periode utama osilasi periodik bujur Bulan karena gangguan Matahari dan planet. Koefisien integer, amplitudo, dan offset (phi), tuple(tuple(tuple(float), float, float))
+# FAKTOR_CL_AKSEN:    faktor koreksi periodik Poisson osilasi periodik bujur Bulan karena gangguan Matahari dan planet. Koefisien integer, amplitudo, dan offset (phi), tuple(tuple(tuple(float), float, float))
+# FAKTOR_CB:          faktor koreksi periode utama osilasi periodik lintang Bulan karena gangguan Matahari dan planet. Koefisien integer, amplitudo, dan offset (phi), tuple(tuple(tuple(float), float, float))
+# FAKTOR_CB_AKSEN:    faktor koreksi periode Poisson osilasi periodik lintang Bulan karena gangguan Matahari dan planet. Koefisien integer, amplitudo, dan offset (phi), tuple(tuple(tuple(float), float, float))
+# detik:              detik kalkulasi (detik), int
+# menit:              menit kalkulasi (menit), int
+# jam:                jam kalkulasi (jam), int
+# zona_waktu:         zona waktu lokal (jam), int
+# hari:               hari kalkulasi (hari), int
+# bulan:              bulan kalkulasi (bulan), int
+# tahun:              tahun kalkulasi (tahun), int
+# JD:                 tanggal Julian (hari), float
+# J2000:              tanggal Julian ketika 11:58:55.816 GMT+0 1 Januari 2000 (hari), float
+# JD_bulan_purnama:   tangga Julian Bulan purnama (hari), float
+# T:                  abad Julian (cy), float
+# CL:                 koreksi periode utama osilasi periodik bujur Bulan karena gangguan Matahari dan planet. (derajat), float
+# C_aksen_L:          koreksi Poisson periodik karena ketidakteraturan lintasan orbital Bumi dan pergeseran posisi planet. (derajat cy^-1), float
+# CB:                 koreksi periode utama osilasi periodik bujur Bulan karena gangguan Matahari dan planet. (derajat), float
+# C_aksen_B:          koreksi Poisson periodik karena ketidakteraturan lintasan orbital Bumi dan pergeseran posisi planet. (derajat cy^-1), float
+# L:                  librasi bujur (radian), float
+# B:                  librasi lintang (radian), float
+# eps:                inklinasi khatulistiwa (radian), float
+# X:                  komponen x dari vektor posisi normal Bulan, float
+# Y:                  komponen y dari vektor posisi normal Bulan, float
+# Z:                  komponen z dari vektor posisi normal Bulan, float
+# delta:              deklinasi (radian), float
+# RA:                 asensio rekta (radian), float
+# theta0:             waktu Sideres di Greenwich (derajat), float
+# theta:              waktu Sideres lokal di bujur tertentu (derajat), float
+# tau:                sudut jam lokal (radian), float
+# elevation:          elevasi Bulan dari pengamat (derajat), float
+# azimuth:            azimut Bulan dari pengamat (derajat), float
+# fase:               fase bulan (hari), float
+# indeks_fase:        nomor fase bulan, float
 
 
 # KONSTANTA
